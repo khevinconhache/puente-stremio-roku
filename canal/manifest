@@ -1,0 +1,12 @@
+title=Puente Stremio
+subtitle=Stremio en la tele, patrones de calibración y ficha técnica
+major_version=1
+minor_version=4
+build_version=1
+mm_icon_focus_hd=pkg:/images/icono_hd.png
+mm_icon_side_hd=pkg:/images/icono_hd.png
+splash_screen_hd=pkg:/images/splash_hd.png
+splash_color=#101014
+splash_min_time=800
+ui_resolutions=hd
+supports_input_launch=1

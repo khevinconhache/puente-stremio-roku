@@ -1,0 +1,11 @@
+config.json
+cache/
+registro/
+prueba/
+patrones/tmp/
+*.log
+*.app/
+PuenteStremio.zip
+Atajos/iPhone/
+__pycache__/
+.DS_Store
